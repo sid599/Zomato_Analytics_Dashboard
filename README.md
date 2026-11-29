@@ -27,12 +27,6 @@ The objective was to derive actionable insights into:
 
 ---
 
-## 🔗 Key Links
-
-- 📂 **GitHub Repository**: https://github.com/abizer007/Zomato_Analytics_Dashboard/tree/main
-- 📊 **Live Power BI Dashboard**: https://abizer007.github.io/Zomato_Analytics_Dashboard/ 
-
----
 
 ## 🧱 Database Schema Overview
 
